@@ -15,9 +15,9 @@ st.set_page_config(
 )
 
 # Header with two logos (matches your previous layout)
-col2, col3 = st.columns([4, 1])
+col1, col2 = st.columns([4, 1])
 
-with col3:
+with col1:
     st.image("images (1).jpg", width=900)
 if not api_key:
     st.error("API key not found. Add GROQ_API_KEY to your .env file.")
