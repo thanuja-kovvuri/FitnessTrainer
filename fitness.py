@@ -18,7 +18,7 @@ st.set_page_config(
 col1, col2 = st.columns([4, 1])
 
 with col1:
-    st.image("images (1).jpg", width=900)
+    st.image("images(1).jpg", width=900)
 if not api_key:
     st.error("API key not found. Add GROQ_API_KEY to your .env file.")
     st.stop()
